@@ -1,0 +1,11 @@
+{
+  "name": "mastra-token-limiter-request-repro",
+  "private": true,
+  "type": "module",
+  "scripts": { "start": "node repro.mjs" },
+  "dependencies": {
+    "@mastra/core": "1.91.0",
+    "ai": "5.0.304",
+    "zod": "4.6.7"
+  }
+}
